@@ -82,6 +82,6 @@ This project integrates with OpenAI GPT-3 using the MagicLoop platform to handle
 
 Feel free to reach out for collaborations or feedback!
 
-📧 Email: parthbhuptani2@gmail.com
+📧 Email: shriramacharya78@gmail.com
 
-🔗 GitHub: https://github.com/parthbhuptani10
+🔗 GitHub: https://github.com/Shriramacharya-git7
